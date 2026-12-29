@@ -1,0 +1,13 @@
+# Eine Regex pro Zeile, {BETRAG} wird zum Geldbetrag.
+# Gilt fuer die mitgelieferte Geld-Erkennung in der Mod.
+manifest:
+  version: 3
+  id: geldeffekt
+  name: GeldEffekt
+  mc: "26.3"
+  loader: fabric
+  side: client
+  entry: de.geldeffekt.GeldEffektClient
+  config: config/geldeffekt-muster.txt
+  preview: false
+  risk: "Nur Anzeige, sendet nichts an den Server. Nicht offiziell von HugoSMP."
